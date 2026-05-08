@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Main",
+      "request": "launch",
+      "mainClass": "main.Main",
+      "projectName": "Flight_Route_Planner_using_Java",
+      "vmArgs": "--module-path \"C:/javafx-sdk-17.0.19/lib\" --add-modules javafx.controls,javafx.fxml,javafx.graphics",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

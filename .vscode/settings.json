@@ -1,0 +1,8 @@
+{
+  "java.project.referencedLibraries": [
+    "C:/javafx-sdk-17.0.19/lib/*.jar"
+  ],
+  "java.project.sourcePaths": [
+    "src"
+  ]
+}
